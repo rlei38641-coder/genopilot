@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+output/*.png
+output/*gb
+test_results.txt
+test_enzyme_results.txt
